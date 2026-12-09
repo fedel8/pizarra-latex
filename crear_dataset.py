@@ -181,9 +181,6 @@ with st.sidebar:
     seed = st.number_input("Semilla aleatoria (seed)", value=42, step=1)
     export_fmt = st.radio("Formato de exportación", ["CSV (.csv)", "DAT (.dat)"], index=0)
 
-    st.divider()
-    if st.button("Finalizar aplicación", type="primary", use_container_width=True):
-        confirmar_cierre()
 
 if t_min >= t_max:
     st.warning("`t inicial` debe ser menor que `t final`.")
