@@ -7,3 +7,8 @@ CoolProp
 pint 
 sympy
 scipy
+time
+signal
+re
+os
+
