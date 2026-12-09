@@ -8,6 +8,5 @@ pint
 sympy
 scipy
 time
-signal
 re
 
