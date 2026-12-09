@@ -17,7 +17,14 @@ APPS = [
         "icono": "📈",
         "descripcion": "Permite cargar y graficar múltiples dataset de diferentes csv.",
         "url": "https://multiplot-multicsv.streamlit.app/",
-    },    
+    },  
+    {
+        "nombre": "Crear Datasets",
+        "categoria": "Matemáticas",
+        "icono": "📑️",
+        "descripcion": "Permite crear y previsualizar sets de datos definidos con ecuaciones paramétricas y exportarlos como csv/dat.",
+        "url": "https://crear-dataset.streamlit.app/",
+    },        
     {
         "nombre": "Graficador de Funciones 3D",
         "categoria": "Matemáticas",

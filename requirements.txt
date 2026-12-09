@@ -10,5 +10,4 @@ scipy
 time
 signal
 re
-os
 
