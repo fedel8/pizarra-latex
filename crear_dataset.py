@@ -171,20 +171,6 @@ def export_dataset(df: pd.DataFrame, fmt: str) -> tuple[bytes, str, str]:
     return content.encode("utf-8"), "Datos.dat", "text/plain"
 
 
-@st.dialog("¿Cerrar la aplicación?")
-def confirmar_cierre():
-    st.write("Se detendrá el servidor de Streamlit y perderás cualquier dato no guardado.")
-    col1, col2 = st.columns(2)
-    with col1:
-        if st.button("Sí, finalizar", type="primary", use_container_width=True):
-            st.warning("Apagando servidor...")
-            time.sleep(1)
-            os.kill(os.getpid(), signal.SIGTERM)
-    with col2:
-        if st.button("Cancelar", use_container_width=True):
-            st.rerun()
-
-
 # --- Configuración Lateral ---
 with st.sidebar:
     st.header("Configuración")
